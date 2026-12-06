@@ -1,0 +1,1 @@
+# Rastreador-de-Gastos-em-Python-com-Click-e-Rich
